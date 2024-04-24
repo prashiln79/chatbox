@@ -7,8 +7,8 @@
   "private": true,
   "scripts": {
     "ng": "ng",
-    "start": "ng serve --host 0.0.0.0",
-    "build": "ng build",
+    "start": "node init && ng serve --host 0.0.0.0",
+    "build": "node init && ng build",
     "buildProduction": "ng build --base-href /riskanalysis/",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
